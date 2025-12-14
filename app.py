@@ -25,7 +25,7 @@ os.environ['OAUTHLIB_INSECURE_TRANSPORT'] = '1'
 
 google_bp = make_google_blueprint(
 
-    client_id=os.environ.get('GOOGLE_OAUTH_CLIENT_ID', '974006956315-c1bnin4alqqqs6ot1ue5m1bk3r07qn3s.apps.googleusercontent.com'),
+    client_id=os.environ.get('GOOGLE_OAUTH_CLIENT_ID', ''),
 
     client_secret=os.environ.get('GOOGLE_OAUTH_CLIENT_SECRET', ''),
 
