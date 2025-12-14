@@ -47,6 +47,8 @@ app.register_blueprint(google_bp, url_prefix="/login")
 
 
 
+
+
 # ---------------- DATABASE SETUP ----------------
 DB_FILE = 'users.db'
 SECRET_PEPPER = os.environ.get('SECRET_PEPPER', 'my secret pepper')
